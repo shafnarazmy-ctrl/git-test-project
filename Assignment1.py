@@ -1,1 +1,1 @@
-print ("I am improving my Git Skills")
+print ("Git stash practice")
